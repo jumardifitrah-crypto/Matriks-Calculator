@@ -1,0 +1,6 @@
+{
+  "name": "Matriks Calculator",
+  "description": "Aplikasi edukasi interaktif offline materi, kalkulator langkah demi langkah, dan kuis matriks Matematika Tingkat Lanjut SMA Kelas XI (Fase F).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
